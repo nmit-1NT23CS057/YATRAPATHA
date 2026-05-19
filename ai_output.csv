@@ -1,0 +1,61 @@
+temple,slot,total_people,capacity,risk,ai_suggestion,alert
+Sabarimala,Evening,368067,50000,Critical,"- Divert crowd at 2 km mark from the temple entrance to prevent congestion on the narrow steps near the sanctum.
+- Split queues at 1.5 km mark using temporary barriers to manage the flow of devotees and prevent overlap of entry and exit zones.
+- Utilize the designated holding space near the 1 km mark to manage the crowd and prevent congestion on the pathway.
+- Implement a staggered entry system, allowing devotees to enter in batches of 50,000 every 30 minutes to control the flow and prevent overcrowding.",🚨
+Sabarimala,Morning,939360,50000,Critical,"- Divert crowd at 1 km mark from the temple entrance to prevent congestion on the narrow steps near the sanctum.
+- Split queues at 500m and 200m marks from the temple entrance to manage the expected crowd of 939360.
+- Utilize the designated holding spaces at 750m and 300m marks from the temple entrance to manage overflow crowds.
+- Implement a staggered entry and exit system, allowing only 1000 devotees to enter and exit every 10 minutes to prevent overlap in entry and exit zones.",🚨
+Tirupati,Evening,429843,80000,Critical,"- Divert crowd from Gate 3 to Gate 5 to reduce congestion in Vaikuntam queue complex.
+- Split the queue at Laddu counter area into two separate lines: one for laddu purchase and another for darshan.
+- Use the darshan halls adjacent to Gate 1 and Gate 2 as holding areas for crowd overflow.
+- Implement a staggered entry and exit strategy, allowing only 100,000 people to enter every 30 minutes, and directing them to exit through separate tunnels.",🚨
+Somnath,Morning,499801,20000,Critical,"- Divert crowd from the main entry gates to the side gates to reduce congestion in the open courtyard.
+- Split queues at the darshan hall entrance into three separate lines for men, women, and senior citizens to maintain order and speed up darshan.
+- Use the large darshan hall's adjacent corridors for holding areas to manage overflow and prevent congestion in the main hall.
+- Implement a staggered entry and exit control strategy, allowing only a set number of devotees to enter the darshan hall at a time to maintain a safe and orderly flow.",🚨
+Tirupati,Morning,1091072,80000,Critical,"- Divert crowd from Gate 1 and Gate 3 to Gate 2 and Gate 4 to reduce congestion in the Vaikuntam queue complex.
+- Split the queue at the Laddu counter area into two separate lines, one for laddu purchase and another for darshan, to reduce congestion.
+- Use the darshan halls as holding areas for devotees who have completed darshan but are waiting for their turn to exit.
+- Implement a staggered entry and exit strategy, allowing devotees to enter through one gate and exit through another to prevent overcrowding in the exit tunnels.",🚨
+Vaishno Devi,Evening,306235,40000,Critical,"- Divert crowd from the long trekking route to the battery car route at Checkpoint 3 to reduce congestion.
+- Split queues at Checkpoint 2 using separate lanes for devotees with and without darshan tokens to maintain order.
+- Use the area near the Bhavan exit tunnel as a holding zone for devotees waiting to exit, and the area near the Bhavan entrance tunnel for devotees waiting to enter.
+- Implement a staggered entry control strategy at the entrance tunnel, allowing a limited number of devotees to enter every 10 minutes to maintain crowd control.",🚨
+Kedarnath,Evening,174683,15000,Critical,"- Divert crowd to the designated holding area near the temple's eastern flank, utilizing the existing slope for crowd dispersal.
+- Split queues into two separate lines: one for devotees with prior registration and another for walk-ins, using the existing queue buildup near the temple gate as a natural divider.
+- Utilize the temple's western flank for holding, creating a buffer zone to prevent crowd congestion near the entrance.
+- Implement a staggered entry system, allowing a limited number of devotees to enter the temple every 10 minutes, with controlled exits through the northern gate.",🚨
+Sabarimala,Afternoon,554039,50000,Critical,"- Divert crowd at 2 km mark from the temple entrance to prevent congestion on the main pathway.
+- Split queues at 1.5 km mark using temporary barriers to manage the flow of devotees.
+- Utilize the open space near the 'Pampa River' for holding and crowd management, with a capacity of 150,000 devotees.
+- Implement a staggered entry and exit system, allowing 50,000 devotees to enter while 50,000 exit, and repeat the cycle to minimize overlap zones.",🚨
+Tirupati,Afternoon,617451,80000,Critical,"- Divert crowd from Gate 1 and Gate 3 to Gate 2 and Gate 4 to reduce congestion in the Vaikuntam queue complex.
+- Split the queue in the Vaikuntam queue complex at the 500-meter mark to reduce congestion and prevent bottlenecks.
+- Use the darshan halls on the upper floors for holding and diverting crowd from the main darshan halls during peak hours.
+- Implement a staggered entry and exit control strategy, allowing only 100,000 devotees to enter every 30 minutes to maintain a safe crowd density.",🚨
+Somnath,Afternoon,304838,20000,Critical,"- Divert crowd from the main entry gates to the side gates to reduce congestion in the open courtyard.
+- Split queues at the darshan hall entrance into two separate lines for men and women to maintain order and speed up the darshan process.
+- Use the large darshan hall's adjacent corridors for holding areas to manage overflow and prevent congestion in the main hall.
+- Implement a staggered entry and exit control strategy, allowing a limited number of devotees to enter the darshan hall every 10 minutes to maintain a safe and orderly flow.",🚨
+Vaishno Devi,Afternoon,478986,40000,Critical,"- Divert crowd from the long trekking route to the battery car route at Checkpoint 3 to reduce congestion.
+- Split queues at Checkpoint 2 into two separate lines for devotees with and without darshan tokens to expedite the process.
+- Use the area near the Bhavan exit tunnel as a holding zone for devotees who have completed darshan and are waiting to exit.
+- Implement a staggered entry control strategy at the main entrance, allowing a limited number of devotees to enter every 15 minutes to maintain crowd safety.",🚨
+Kedarnath,Morning,395666,15000,Critical,"- Divert crowd to the designated holding area near the temple's eastern flank, utilizing the existing slope for crowd dispersal.
+- Split queues into three sections: one for devotees with disabilities, one for senior citizens, and one for general devotees, using temporary barriers near the temple gate.
+- Utilize the nearby open spaces for holding areas, allocating 2 areas for devotees waiting for entry and 1 area for devotees who have completed their darshan.
+- Implement a staggered entry system, allowing 100,000 devotees to enter the temple every 30 minutes, with controlled entry and exit points at the temple gate.",🚨
+Somnath,Evening,208163,20000,Critical,"- Divert crowd to the open courtyard for initial gathering and registration.
+- Split queues at the wide entry gates, using the large darshan hall as a secondary entry point for the second half of the crowd.
+- Use the darshan hall as a holding area for the crowd before entering the main temple, and the open courtyard for overflow.
+- Implement a one-way entry and exit control strategy, directing the crowd to enter through the wide entry gates and exit through the darshan hall.",🚨
+Vaishno Devi,Morning,780542,40000,Critical,"- Divert crowd from the long trekking route to the battery car route at Checkpoint 3 to reduce congestion.
+- Split queues at Checkpoint 2 into two separate lines for devotees with and without darshan tokens to expedite the process.
+- Use the area near the Bhavan exit tunnel as a holding zone for devotees who have completed darshan and are waiting to exit.
+- Implement a staggered entry control strategy at the main entrance, allowing a limited number of devotees to enter every 10 minutes to maintain a safe crowd density.",🚨
+Kedarnath,Afternoon,242651,15000,Critical,"- Divert crowd to the designated holding area near the temple's eastern wing, utilizing the existing slope for crowd dispersal.
+- Split queues into two separate lines: one for devotees with prior registration and another for walk-ins, using the existing queue buildup near the temple gate as a natural divider.
+- Utilize the temple's western wing for holding, where a temporary queue management system can be set up to manage the crowd.
+- Implement a staggered entry system, allowing a limited number of devotees to enter the temple every 10 minutes, with controlled exits through the northern gate.",🚨

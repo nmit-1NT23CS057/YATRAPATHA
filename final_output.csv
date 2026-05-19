@@ -1,0 +1,16 @@
+temple,slot,total_people,capacity,risk
+Sabarimala,Evening,368067,50000,Critical
+Sabarimala,Morning,939360,50000,Critical
+Tirupati,Evening,429843,80000,Critical
+Somnath,Morning,499801,20000,Critical
+Tirupati,Morning,1091072,80000,Critical
+Vaishno Devi,Evening,306235,40000,Critical
+Kedarnath,Evening,174683,15000,Critical
+Sabarimala,Afternoon,554039,50000,Critical
+Tirupati,Afternoon,617451,80000,Critical
+Somnath,Afternoon,304838,20000,Critical
+Vaishno Devi,Afternoon,478986,40000,Critical
+Kedarnath,Morning,395666,15000,Critical
+Somnath,Evening,208163,20000,Critical
+Vaishno Devi,Morning,780542,40000,Critical
+Kedarnath,Afternoon,242651,15000,Critical
